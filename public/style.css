@@ -8,7 +8,9 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;font-family:ui-rounded,-apple-system,"SF Pro Rounded",system-ui,"Segoe UI",Roboto,sans-serif;
-  background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px}
+  background:var(--cream);color:var(--ink);line-height:1.55;font-size:17px;
+  display:flex;flex-direction:column;min-height:100vh}
+main{flex:1 0 auto}
 img{max-width:100%}
 a{color:var(--palm2)}
 .wrap{max-width:1060px;margin:0 auto;padding:0 18px}
@@ -123,6 +125,7 @@ form.fl button:hover{background:#a81e4e}
 .tel{font-weight:800;color:var(--guava);text-decoration:none}
 .tel:hover{text-decoration:underline}
 .mini{font-size:.88rem;color:var(--mut)}
+.foot .mini{color:#e9ddc5}
 
 @media(max-width:860px){
   .fl-hero .wrap,.duo{grid-template-columns:1fr}
