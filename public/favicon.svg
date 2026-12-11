@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0d3b2e"/>
+  <circle cx="24" cy="40" r="10" fill="#e8940a"/>
+  <circle cx="40" cy="34" r="8" fill="#c2255c"/>
+  <path d="M24 30c2-6 8-8 12-7" stroke="#fbf4e6" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <text x="32" y="58" font-family="system-ui,sans-serif" font-size="12" font-weight="800" fill="#fbf4e6" text-anchor="middle">FL</text>
+</svg>
