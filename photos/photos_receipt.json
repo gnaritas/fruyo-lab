@@ -1,0 +1,44 @@
+{
+  "slug": "fruyo-lab",
+  "biz": "Fruyo Lab",
+  "detail_name": "Fruyo Lab",
+  "matched_name": "Fruyo Lab",
+  "matched_addr": "821 Martin Road, Martindale Plaza, Amarillo TX",
+  "source": "facebook-page",
+  "source_url": "https://www.facebook.com/profile.php?id=61596109436317&sk=photos",
+  "count": 4,
+  "photos": [
+    {
+      "file": "122121467577536981.jpg",
+      "bytes": 48038,
+      "w": 414,
+      "h": 414,
+      "sha256": "03abfd2b8fe44a2a1cd79b8a7d7a0f1ab97538da521adae76d90e263ec79319e",
+      "alt": "Group portrait in front of the Fruyo Lab neon sign with fruit drinks"
+    },
+    {
+      "file": "122122401537536981.jpg",
+      "bytes": 36840,
+      "w": 414,
+      "h": 414,
+      "sha256": "8511d7687ec9f70edf0265e75043e3422353e4423ff1dc3c8f2474bf55e1e4ac",
+      "alt": "Hand holding a pink fruit smoothie cup beside the Fruyo Lab neon sign"
+    },
+    {
+      "file": "122123486571536981.jpg",
+      "bytes": 33542,
+      "w": 414,
+      "h": 414,
+      "sha256": "95e01935e3ff6d0abeb31557d33f88701919fa20c9fb44b1dd2527af2ea207b9",
+      "alt": "Frozen berry drink in a Fruyo Lab branded cup on a decorated green wall"
+    },
+    {
+      "file": "122123743287536981.jpg",
+      "bytes": 28086,
+      "w": 414,
+      "h": 414,
+      "sha256": "1d89fcaf90b1746d059dd307bd27454ee0880e3f93d7ddc234a77328ee2e9d44",
+      "alt": "Layered iced coffee drink in a Fruyo Lab branded cup with whipped cream"
+    }
+  ]
+}

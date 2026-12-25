@@ -34,3 +34,18 @@ Card t_5ae667c7 · built 2026-12-11 · template-v2 · 10 pages
 
 ## Facts source (card body, all press-sourced)
 Menu: fruit drinks/smoothies/Vietnamese coffee/teas/wellness shots/jelly desserts (KFYO 2026-12-10). Address 821 Martin Rd, Martindale Plaza (Madina International Food Market next door). Grand opening Fri 2026-12-11 11am–midnight. Owners = Lemongrass Sushi and Pho (2207 S Western St Ste 800, (806) 352-5535). Zip 79107 (realmo/OSM). Geo 35.2228493/-101.8126039 (OSM node).
+
+## RE-CHECK 2026-12-18 (wake 07:30 CST) — photos still EMPTY → re-park +7d
+Hunt results (all fail-closed; zero own photos):
+- shop_photos.py rc=0 BUT receipt detail_name "Any Lab Test Now" ≠ "Fruyo Lab" (generic-token "Lab" overlap only — back-home-thrift class). Vision-checked all 6 photos: Any Lab Test Now storefront (unit 201-L), a video frame, promo graphics — zero Fruyo Lab. Receipt renamed photos_receipt.anylabtestnow-mismatch.json (evidence kept; clears the script's SKIP guard for the next hunt).
+- GBP: shop's own listing STILL absent. Only "Fruyo Lab" place on Maps = Forks WA homonym (fid 0x548e75b02e41ebf1:0xd15cf0eac5e342b1, detail resolves "Lefor Labs", software company). City-suffixed search ("Fruyo Lab Amarillo TX") returns lab-type candidates only.
+- FB page id 61596109436317 (press-verified: kisselpaso + thebullamarillo both link it as Fruyo Lab) does NOT resolve in the browser lane — desktop + mobile renders both show the logged-in user profile; the press share link (facebook.com/share/1ECdQwwsVF/) is the "Fruyo Lab Grand Opening!" EVENT page. No album harvestable.
+- Press image (townsquare attachment-img_6527): 3 drinks on a table, no signage/storefront — not gallery-grade.
+- No-site re-verify HOLDS: fruyo.net/.org unregistered (Verisign/PIR RDAP 404; rdap.org 302s were redirects), fruyo.com = CSC corporate homonym (unchanged since 12-11), brand SERP = press pieces + our own demo repo only. Shop active: Santa Ken fundraiser Sun 2026-12-20 11am-10pm (thebullamarillo). No owner site launched.
+- Demo hosts: fruyo-lab-demo.up.railway.app → 200 ✓. fruyo-lab.onsmalltalk.com IS in the wildcard map (208 entries) but curls 000 — wildcard cert not issued: edge serves fallback CN=*.up.railway.app (salty-jax 200 = legacy exact-cert route; fenton/tortugas same 000 class on shared edge vmilj3kj). Cert issuance is owned by the cert waker (t_0294f820 lineage); PITCH requires subdomain-200 proof first.
+- Gallery card created: see comment (blocked, owner-sourced) per doctrine + Wedgewood precedent t_c841e9c3.
+
+## WAKE CONTRACT v2 (parked SCHEDULED_UNTIL=2026-12-25T07:30:00-06:00)
+1. Re-run shop_photos.py --slug fruyo-lab (receipt slot is clean). ≥3 own photos → shop_photos_inject.py gallery + pixel, re-verify, registry re-clear (lemongrassamarillo@gmail.com, email+name both sides), v7 pitch "Website demo for Fruyo Lab", tz gate America/Chicago fail-closed.
+2. Pitch link MUST be https://fruyo-lab.onsmalltalk.com — prove 200 + branded title before send (wildcard-cert gate). If still 000, check cert-waker state; hold the send; never substitute *.up.railway.app in owner mail.
+3. Still empty → gallery card (blocked, owner-sourced) is already open: comment tally + state-card flag to Ramon; pitch stays parked — owner-sourced resolution rides the gallery card, no auto-need.

@@ -1,0 +1,62 @@
+{
+ "slug": "fruyo-lab",
+ "biz": "Fruyo Lab",
+ "detail_name": "Any Lab Test Now",
+ "matched_name": "Any Lab Test Now",
+ "matched_addr": "",
+ "fid": "0x870150f870e2e85f:0x2dc9c44b0e8b0f22",
+ "source": "google-maps-listing",
+ "harvested": "2026-12-18T05:54:24-0800",
+ "count": 6,
+ "photos": [
+  {
+   "file": "photo-1.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi7grlpc2Xo6j4kwKWAB9zoowbApQRQiqz5KUqh5rtGsNsLZxdbEUc69aiWiV7-rXGayHetcFPvE5cxQuNubXRjdrMnjHlGskV3Sh3LitU6qZCKlNP2w2h7xBxxZqdTUmVfjiSY=w900-h675-p-k-no",
+   "bytes": 102378,
+   "w": 900,
+   "h": 675,
+   "sha256": "7ca5fd52b385cefa"
+  },
+  {
+   "file": "photo-2.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguMhB7UsAzCUD-zX8-qDax23mHJ4PMpcaN9VxM0kJv7x_Eka1gFnwT2r7woFoUkCgxH5D6hqZ7cXjzufRYQinVK_Epb8EdQoNDTPM1IowMYJVK-QdGzY3FMVySkeQDheZOTMjKCg=w900-h675-p-k-no",
+   "bytes": 66578,
+   "w": 900,
+   "h": 675,
+   "sha256": "3e75d73ae2d0234a"
+  },
+  {
+   "file": "photo-3.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhDxxVNO3r3FFk2fgyDzFEvjlv37_NbrPGYWFyheZcJbHRtvVqv3S8XmSfk_vUGSB21HLETWdIj_uap7QwfiGZlRJyiuPe09jyc4_EFN7PtNlOTAfm9lLcKyTd3K1xUlhvdJjK9=w900-h675-p-k-no",
+   "bytes": 213129,
+   "w": 900,
+   "h": 675,
+   "sha256": "9884c427aa462093"
+  },
+  {
+   "file": "photo-4.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMwiFh1liyL15RAJ-7cvzNRII3SZiGora0ouQGcVdtDgumbAgSPsPo9hzsUgRkh0jJdj4qc7bCJlxM1Ee5fx-sRtLM8JTH5xIVpF42ixs7yEzn895cK5hH3ZbQYx_w344Im6af=w900-h675-p-k-no",
+   "bytes": 129436,
+   "w": 900,
+   "h": 675,
+   "sha256": "f6872ccf539381c0"
+  },
+  {
+   "file": "photo-5.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6L8VL88j5rr0u427uCotplWZpTTDA3yusGmfzJfRs6CHskI5czc-El-OaaB2f8XDhyiW8V_FF9p4Epz93E17MJXn74wGa0PjbKQQCwXmttZjl_SOs9Ssh70CMM-PQQXiSzjHQ=w900-h675-p-k-no",
+   "bytes": 86240,
+   "w": 900,
+   "h": 675,
+   "sha256": "2cb3226b91a45034"
+  },
+  {
+   "file": "photo-6.jpg",
+   "url": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgzA2QP7KT3kvcOURuY8mJgcxoTmftM12i8YPHjShUnGFaUZ3MISibMSvKXIhSASAF10UowbKydaWvaK85ekssgBc5VRFhkVTKeO83pHat6O6PVG0ZLe6O_wfAITnn_PbDIGnL_uw=w900-h675-p-k-no",
+   "bytes": 86240,
+   "w": 900,
+   "h": 675,
+   "sha256": "2cb3226b91a45034"
+  }
+ ],
+ "photos_available_on_listing": 10
+}
